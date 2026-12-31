@@ -2,7 +2,9 @@
 
 **English** · [Français](README.fr.md)
 
-[Website](https://mickadoua.github.io/voltdeck/) · [Project page on dm-consulting.tech](https://www.dm-consulting.tech/en/open-source/voltdeck) · [Apache-2.0](LICENSE)
+[Website](https://voltdeck.dm-consulting.tech/en/) · [Project page on dm-consulting.tech](https://www.dm-consulting.tech/en/open-source/voltdeck) · [Apache-2.0](LICENSE)
+
+[![The Voltdeck website: a camper van cut open, with its battery, fridge and lights](docs/site-en.jpg)](https://voltdeck.dm-consulting.tech/en/)
 
 A **read-only** mobile dashboard for the 12/24 V electrical systems of vans, boats and off-grid sites. It brings the Bluetooth readings of lithium batteries with a BMS, MPPT solar controllers, DC-DC chargers and shunts into a single app, whatever their brand.
 

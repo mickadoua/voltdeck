@@ -2,6 +2,10 @@
 
 [English](README.md) · **Français**
 
+[Site](https://voltdeck.dm-consulting.tech/) · [Page du projet sur dm-consulting.tech](https://www.dm-consulting.tech/fr/open-source/voltdeck) · [Apache-2.0](LICENSE)
+
+[![Le site de Voltdeck : un van vu en coupe, avec sa batterie, son frigo et ses lampes](docs/site.jpg)](https://voltdeck.dm-consulting.tech/)
+
 Tableau de bord mobile **en lecture seule** pour les systèmes électriques 12/24 V de vans, bateaux et sites isolés. Il réunit dans une seule app les mesures Bluetooth des batteries lithium à BMS, des régulateurs solaires MPPT, des chargeurs DC-DC et des shunts, quelle que soit leur marque.
 
 <p>
